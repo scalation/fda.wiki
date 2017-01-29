@@ -1,0 +1,1 @@
+* Ramsay, J. O., and B. W. Silverman. 2005. Functional Data Analysis. 2nd ed. Springer Series in Statistics. New York: Springer-Verlag. doi:10.1007/b98888. [permalink](http://link.springer.com/10.1007/b98888) [uga-link](http://link.springer.com.proxy-remote.galib.uga.edu/book/10.1007/b98888)
